@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **This repository is archived.**  
+> The original author (`sta-szek`) has resumed active maintenance of **pojo-tester**.  
+> Please use the official upstream repository: **[sta-szek/pojo-tester](https://github.com/sta-szek/pojo-tester)**
+>
+> *(Existing `io.github.openjavalibs:pojo-tester` artifacts on Maven Central will remain available, but no further updates will be published here.)*
+
 **POJO TESTER**
 
 Pojo Tester is a powerful and lightweight open-source Java library designed to simplify the process of testing Plain Old Java Objects (POJOs). It helps developers automate the validation of Java objects by verifying common scenarios such as constructors, getters, setters, equals, hashCode, and toString methods. The library ensures that POJOs adhere to standard conventions, providing a quick way to perform basic checks without the need for extensive test cases.
